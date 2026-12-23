@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+</head>
+<body>
+    <form>
+        <h2>join here</h2>
+        <label for="name">user name: </label>
+        <input type="text" placeholder="name" required> <br>
+        <label for="email">email: </label>
+        <input type="email" placeholder="email" required> <br>
+        <label for="phone">phone: </label>
+        <input type="number" placeholder="phone" required pattern="[0-9]{11}"> <br>
+        <label for="age">age: </label>
+        <input type="number" placeholder="age" required min="12" max="26"> <br>
+        <label for="birth">date of birth: </label>
+        <input type="date" placeholder="date of birth" required> <br>
+        <label for="password">password: </label>
+        <input type="password" placeholder="password" required pattern="^\d{10}$"> <br>
+        topics you like : <br>
+        <input type="checkbox" id="html" name="topics" value="html" required>
+        <label for="html">html</label> <br>
+        <input type="checkbox" id="css" name="topics" value="css" required>
+        <label for="css">css</label> <br>
+        <input type="checkbox" id="javascript" name="topics" value="javascript" required>
+        <label for="javascript">javascript</label> <br>
+        <input type="checkbox" id="python" name="topics" value="python" required>
+        <label for="python">python</label> <br>
+        <label for="range">hours </label><br>
+        <input type="range" id="range" name="level" min="1" max="10" required><br>
+        <input type="radio" id="beginner" name="gender" value="male" required>
+        <label for="beginner">beginner</label><br>  
+        <input type="radio" id="intermediate" name="gender" value="female" required>
+        <label for="intermediate">intermediate</label><br>
+        <input type="radio" id="advanced" name="gender" value="advanced" required>
+        <label for="advanced">advanced</label><br>
+        <input type="submit" value="join now">
+    </form>
+</body>
+</html>
